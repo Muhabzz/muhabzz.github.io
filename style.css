@@ -659,3 +659,17 @@ h1, h2, h3 { line-height: 1.18; letter-spacing: -0.02em; font-weight: 700; text-
 .try-cta h3 { font-size: 1.25rem; margin-bottom: 0.5rem; }
 .try-cta p { color: var(--muted); max-width: 56ch; margin: 0 auto 1.4rem; }
 .try-cta:hover { transform: none; }
+
+/* Live Demo + Challenge cards (section 05) */
+.try-grid { display: grid; gap: 1.25rem; margin-top: 2rem; }
+@media (min-width: 760px) { .try-grid { grid-template-columns: 1fr 1fr; } }
+.try-grid .try-cta { margin-top: 0; display: flex; flex-direction: column; align-items: center; }
+.try-grid .try-cta .btn { margin-top: auto; }
+.try-grid .try-cta p { margin-bottom: 1.4rem; }
+.try-demo { border-color: rgba(34, 211, 238, 0.45); background:
+  radial-gradient(ellipse 80% 70% at 0% 0%, rgba(43, 91, 255, 0.16), transparent 70%),
+  radial-gradient(ellipse 70% 70% at 100% 100%, rgba(34, 211, 238, 0.10), transparent 70%),
+  linear-gradient(180deg, rgba(255, 255, 255, 0.045), rgba(255, 255, 255, 0.015)); }
+.try-tag { display: inline-block; font-size: 0.72rem; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase;
+  color: #22D3EE; background: rgba(34, 211, 238, 0.10); border-radius: 999px; padding: 0.3rem 0.8rem; margin-bottom: 0.9rem; }
+.try-grid .try-cta .try-note { font-size: 0.8rem; color: var(--faint, var(--muted)); margin: 1rem auto 0; max-width: 46ch; }

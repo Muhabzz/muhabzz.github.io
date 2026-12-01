@@ -70,6 +70,7 @@
         <a href="#solution">Solution</a>
         <a href="#how">How It Works</a>
         <a href="#features">Features</a>
+        <a href="#try">Live Demo</a>
         <a href="#stage">Stage</a>
         <a href="#team">Team</a>
         <a class="btn btn-primary btn-sm" href="#solution">Explore RAGShield</a>
@@ -97,6 +98,7 @@
           <div class="hero-cta reveal" style="--i:3">
             <a class="btn btn-primary" href="#solution">Explore RAGShield</a>
             <a class="btn btn-ghost" href="#how">View Architecture</a>
+            <a class="btn btn-ghost" href="https://demo.ragshield.app" target="_blank" rel="noopener">Try the Live Demo ↗</a>
           </div>
           <p class="hero-status reveal" style="--i:4">
             <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M8.5 12.2l2.4 2.4 4.6-4.8" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
@@ -376,13 +378,23 @@
             <div class="msg-meta"><span class="who">RAGShield</span><span class="lang-tag">English</span></div>
             <p class="bubble reply reply-danger">Request Blocked — Malicious Prompt / Unauthorized Data Request</p>
           </div>
-          <p class="scenario-note reveal">Illustrative scenario. The input firewall that refuses prompts like the third example is live — you can try it yourself below. The retrieval and access-control checks behind the first two are built and entering independent evaluation, and Arabic support is a design target.</p>
+          <p class="scenario-note reveal">Illustrative scenario. The input firewall that refuses prompts like the third example is live, and so is a full demo of the pipeline — you can try both below. The retrieval and access-control checks behind the first two are built and entering independent evaluation, and Arabic support is a design target.</p>
         </div>
 
-        <div class="card try-cta reveal">
-          <h3>Try the Input Firewall yourself</h3>
-          <p>The RAGShield Input Firewall is live. Test your prompt-injection skills across four levels — from a naïve assistant to the real firewall guarding a synthetic clinical record, in Arabic and English.</p>
-          <a class="btn btn-primary btn-lg" href="https://challenge.ragshield.app" target="_blank" rel="noopener">Launch the Red Team Challenge →</a>
+        <div class="try-grid" id="try">
+          <div class="card try-cta try-demo reveal">
+            <span class="try-tag">New · Live Demo</span>
+            <h3>Watch a request go through RAGShield</h3>
+            <p>Pick a guided scenario or ask as a doctor, then follow your question layer by layer: input firewall, sensitive-data detection, masking, doctor authorization and the answer. English and Egyptian Arabic, no sign-up.</p>
+            <a class="btn btn-primary btn-lg" href="https://demo.ragshield.app" target="_blank" rel="noopener">Open the Live Demo ↗</a>
+            <p class="try-note">The security layers run on the real RAGShield backend; retrieval, the language model and output checks are rule-based stand-ins in the demo and are labelled as simulated.</p>
+          </div>
+          <div class="card try-cta reveal">
+            <span class="try-tag">Red Team Challenge</span>
+            <h3>Try the Input Firewall yourself</h3>
+            <p>Test your prompt-injection skills across four levels — from a naïve assistant to the real firewall guarding a synthetic clinical record, in Arabic and English.</p>
+            <a class="btn btn-ghost btn-lg" href="https://challenge.ragshield.app" target="_blank" rel="noopener">Launch the Challenge →</a>
+          </div>
         </div>
       </div>
     </section>
@@ -577,6 +589,7 @@
             <li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M8.5 12.2l2.4 2.4 4.6-4.8" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>Retrieval firewall, trust scoring and output checks</li>
             <li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M8.5 12.2l2.4 2.4 4.6-4.8" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>Tamper-evident audit log</li>
             <li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M8.5 12.2l2.4 2.4 4.6-4.8" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>Docker packaging</li>
+            <li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M8.5 12.2l2.4 2.4 4.6-4.8" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>Public interactive demo of the pipeline (demo.ragshield.app) and Red Team Challenge (challenge.ragshield.app)</li>
           </ul>
           <p class="progress-note">Results so far come from internal evaluation on development data; independent end-to-end testing on unseen attacks is next. No pilot or deployment claims.</p>
         </aside>
@@ -734,6 +747,14 @@
         <a href="mailto:support@ragshield.app">
           <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5.5" width="17" height="13" rx="2" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M4.5 7.5l7.5 5.5 7.5-5.5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
           support@ragshield.app
+        </a>
+        <a href="https://demo.ragshield.app" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M10 8.5l5.5 3.5-5.5 3.5z" fill="currentColor"/></svg>
+          demo.ragshield.app
+        </a>
+        <a href="https://challenge.ragshield.app" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          challenge.ragshield.app
         </a>
         <p class="footer-small">Core repositories are private.</p>
         <a class="back-top" href="#top">Back to top ↑</a>
